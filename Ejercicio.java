@@ -11,7 +11,7 @@ public class Ejercicio {
  
     int edad = scanner.nextInt();
  
-    System.out.println("¡Hola, " + nombre + "! Tienes " + edad + " años.");
+    System.out.println("¡Hola que tal?, " + nombre + "! Tienes " + edad + " años.");
 
     scanner.close();
  }
